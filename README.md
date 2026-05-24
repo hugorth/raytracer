@@ -1,14 +1,14 @@
-# RayTracing Atelier
+# RayTracer
 
 Prototype macOS natif en C++/Objective-C++ avec rendu temps reel sur GPU via Metal.
 
 ## Ce que fait l'application
 
-- Ray tracing temps reel avec reflexions speculaires
-- Spheres, boites et plans editables a chaud
+- Ray tracing temps reel avec reflexions de lumières
+- Spheres, boxes et plans editables comme on veut
 - Lumiere point ou directionnelle
 - Deplacement fluide de l'objet selectionne au clavier
-- Interface native AppKit sobre, non "UI generee a l'aveugle"
+- Interface native AppKit sobre
 
 ## Build
 
